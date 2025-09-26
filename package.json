@@ -1,4 +1,14 @@
 {
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "dev": "nodemon --watch src -e ts --exec ts-node src/server.ts",
+    "seed": "ts-node src/db/seeder/runAllSeeders.ts"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "nodemon": "^3.0.0",
+    "ts-node": "^10.9.2"
+  },
   "dependencies": {
     "bcrypt": "^6.0.0",
     "dotenv": "^17.2.2",
@@ -7,6 +17,7 @@
     "joi": "^18.0.1",
     "jsonwebtoken": "^9.0.2",
     "mysql2": "^3.15.1",
+    "reflect-metadata": "^0.2.2",
     "typeorm": "^0.3.27",
     "typescript": "^5.9.2",
     "winston": "^3.17.0"
